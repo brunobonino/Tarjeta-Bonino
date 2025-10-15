@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(139, 185, 228);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imgCentral { 
+    width: 350px;
+    height: auto;
+}
+   
+    
+
+
+.logow{
+    width: 50px;
+    height: auto;
+}
+
+
+.logomaps{
+    width: 50px;
+    height: auto;
+}
